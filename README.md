@@ -114,6 +114,208 @@ I strongly believe **AI is the next evolution of DevOps**. I integrate AI in rea
 
 ## 🧠 Featured Projects
 
+# 🏦 AI Banking System — AI-Powered Financial Intelligence ⭐
+
+<p align="center">
+  <img src="https://cdn-icons-png.flaticon.com/512/2830/2830284.png" width="200" alt="AI Banking System">
+</p>
+
+<p align="center">
+
+**An AI-powered Banking Dashboard built with React, FastAPI, PostgreSQL, Docker & Google Cloud Platform**
+
+Transforming raw banking transactions into actionable financial intelligence through AI-driven analytics and personalized financial insights.
+
+</p>
+
+---
+
+# 🚀 Key Features
+
+## 💳 Smart Banking Dashboard
+
+- 📊 Real-time Account Summary
+- 💰 Income vs Expenses Overview
+- 💵 Savings Analysis
+- 🏆 AI Financial Health Score
+- 📈 Monthly Spending Trends
+
+---
+
+## 🤖 AI Financial Intelligence
+
+- AI Financial Health Score
+- Spending Pattern Analysis
+- Personalized Financial Recommendations
+- Monthly Expense Analytics
+- AI-powered Customer Insights
+
+---
+
+## 📊 Data Visualization
+
+- 📈 Interactive Spending Charts
+- 📂 Category-wise Expense Tracking
+- 📊 Dynamic Dashboard Cards
+- 💳 Live Recent Transactions
+
+---
+
+## ⚡ FastAPI Backend APIs
+
+- Dashboard Analytics API
+- Spending Chart API
+- Recent Transactions API
+- Financial Health API
+- AI Recommendation API
+- Swagger API Documentation
+
+---
+
+## 🗄️ Database
+
+- PostgreSQL
+- Dynamic Transaction Generation
+- Banking Data Seeding
+- Customer Transaction History
+
+---
+
+## ☁️ Deployment
+
+- Docker
+- Docker Compose
+- Google Cloud Platform (GCP)
+- Multi-container Architecture
+
+---
+
+# 🛠️ Tech Stack
+
+| Category | Technologies |
+|----------|--------------|
+| Frontend | React, Vite, Tailwind CSS |
+| Backend | FastAPI, Python |
+| Database | PostgreSQL |
+| Charts | Recharts |
+| Deployment | Docker, Docker Compose |
+| Cloud | Google Cloud Platform |
+| APIs | REST APIs |
+| Documentation | Swagger UI |
+
+---
+
+# 📈 Business Value
+
+- ✅ Personalized Banking Experience
+- ✅ Intelligent Customer Insights
+- ✅ AI-assisted Financial Planning
+- ✅ Improved Customer Engagement
+- ✅ Data-driven Banking Decisions
+- ✅ Foundation for Next-generation AI Banking
+
+---
+
+# 🔮 Future Roadmap
+
+- 🤖 LLM-powered Banking Assistant
+- 🚨 AI Fraud Detection
+- 💳 Loan Eligibility Prediction
+- 📈 Credit Risk Analysis
+- 🔔 Real-time Banking Notifications
+- 📄 PDF Statement Generation
+- ☸ Kubernetes Deployment
+- ⚙ GitHub Actions CI/CD Pipeline
+
+---
+
+# 🌐 Live Demo
+
+## 🖥️ Frontend
+
+**URL**
+
+```
+http://35.200.182.160:5173
+```
+
+---
+
+## 📄 Swagger API Documentation
+
+**URL**
+
+```
+http://35.200.182.160:8000/docs
+```
+
+---
+
+## 💻 GitHub Repository
+
+**Repository**
+
+```
+https://github.com/ai-aadi-ops/AI-Banking-System
+```
+
+---
+
+# 💡 Project Highlights
+
+- 🚀 End-to-End Full Stack Banking Application
+- 🤖 AI-powered Financial Analytics
+- 📊 Interactive Dashboard
+- 📈 Dynamic Spending Charts
+- 🗄️ PostgreSQL Integration
+- ⚡ Production-ready REST APIs
+- 🐳 Dockerized Multi-container Deployment
+- ☁️ Google Cloud Deployment
+- 📄 Swagger API Documentation
+- 💳 Real-world Banking Use Case
+
+---
+
+# 🚀 Installation
+
+```bash
+git clone https://github.com/ai-aadi-ops/AI-Banking-System.git
+
+cd AI-Banking-System
+
+docker compose up --build
+```
+
+Open:
+
+Frontend
+
+```
+http://localhost:5173
+```
+
+Backend
+
+```
+http://localhost:8000
+```
+
+Swagger
+
+```
+http://localhost:8000/docs
+```
+
+---
+
+# ⭐ If you like this project
+
+Please consider giving this repository a ⭐ on GitHub.
+
+It motivates me to build more AI-powered DevOps & Banking solutions.
+
+---
+
 <p align="center">
   <img src="https://cdn-icons-png.flaticon.com/512/4712/4712035.png" width="200" height="200" alt="AI Chatbot Logo">
 </p>
