@@ -2,15 +2,20 @@
 
 # 👋 Welcome to My AI-Ops Universe
 
-<div align="center">
-
-<img src="AADI.jpg" width="260" alt="Aaditya Acharya" />
+<img src="AADI.jpg" width="240" alt="Aaditya Acharya" />
 
 ## **Aaditya Acharya**
 
 ### 🔐 DevSecOps Engineer | 🚀 CI/CD Specialist | ☁️ Cloud Engineer | 🤖 AI Automation Innovator
 
-[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code\&size=23\&duration=3000\&pause=1000\&color=0A66C2\&center=true\&vCenter=true\&width=1000\&lines=DevSecOps+Engineer+%40+TCS;Security-Driven+CI%2FCD+Automation;AI-Augmented+DevOps+Practitioner;Cloud+%26+Infra+Engineer;Always+Learning%2C+Always+Building!)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=0A66C2&center=true&vCenter=true&width=900&lines=DevSecOps+Engineer+%40+TCS;Security-Driven+CI%2FCD+Automation;AI-Augmented+DevOps+%26+RAG+Builder;Cloud+%26+Container+Infra+Engineer;Always+Learning%2C+Always+Building!)](https://git.io/typing-svg)
+
+<p align="center">
+  <a href="https://ai-banking-system-1-pdow.onrender.com/robert-dashboard"><img src="https://img.shields.io/badge/🚀_Live_AI_Banking_Demo-06b6d4?style=for-the-badge" alt="Live Demo" /></a>
+  <a href="https://linkedin.com/in/aaditya-ops"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:aadityaacharya2109@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=ai-aadi-ops&style=for-the-badge&color=1f2937" alt="Profile Views" />
+</p>
 
 </div>
 
@@ -18,402 +23,254 @@
 
 ## 🔐 About Me — *Where DevSecOps Meets AI*
 
-<img align="right" src="https://images.unsplash.com/photo-1644165918597-f182dc5e43f8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwzfHxkZXZvcHMlMjBhdXRvbWF0aW9ufGVufDB8fHx8MTc1NjEzMjMzMXww&ixlib=rb-4.1.0&q=85" width="400" height="150" alt="DevOps Automation">
+<img align="right" src="https://images.unsplash.com/photo-1644165918597-f182dc5e43f8?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHwzfHxkZXZvcHMlMjBhdXRvbWF0aW9ufGVufDB8fHx8MTc1NjEzMjMzMXww&ixlib=rb-4.1.0&q=85" width="380" alt="DevOps Automation" />
 
-I am a **DevSecOps Engineer** with deep experience in secure CI/CD pipelines, cloud infrastructure, automation, and **AI-powered engineering**. Working in a live **banking environment at TCS**, I design and implement secure, scalable and AI-augmented DevOps workflows.
+I am a **DevSecOps Engineer** with deep experience in secure CI/CD pipelines, cloud infrastructure, automation, and **AI-powered engineering**. Working in a live **banking environment at TCS**, I design and implement secure, scalable, and AI-augmented DevOps workflows.
 
 My expertise blends **DevOps + Security + Cloud + AI** to solve modern engineering challenges.
 
 ### 💡 I Focus On:
-
-<aling="left"
-* ✔️ Security-first CI/CD (SAST, DAST, Quality Gates)
-* ✔️ Cloud-native deployment automation
-* ✔️ Intelligent release validation (Python + AI)
-* ✔️ Automated documentation & predictive monitoring
-* ✔️ Container security & compliance (Docker/K8s)
+- ✔️ Security-first CI/CD (SAST, DAST, Quality Gates)
+- ✔️ Cloud-native deployment automation
+- ✔️ Intelligent release validation (Python + AI)
+- ✔️ Full-stack AI applications & RAG-grounded advisors
+- ✔️ Container security & compliance (Docker / Kubernetes)
 
 > **“Automation builds efficiency. Security builds trust. AI builds intelligence.”**
 
+<br clear="right" />
+
 ---
 
-## 🛡️ DevSecOps Skillset
+## 🧠 Flagship Project — AI Banking System
 
-<img align="right" src="https://images.unsplash.com/photo-1552664730-d307ca884978?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHwyfHxza2lsbCUyMGRldmVsb3BtZW50fGVufDB8fHx8MTc1NjEzMjQzOHww&ixlib=rb-4.1.0&q=85" width="300" height="200" alt="Skill Development">
+<div align="center">
+
+### 🏦 **AI Banking System — Multi-User Financial Intelligence & Multilingual AI Advisor**
+
+*Transforming raw bank statements (**PDF, Excel/CSV, Screenshots**) into actionable financial intelligence with multi-currency analytics, **10+ regional languages**, and a **RAG-grounded conversational AI advisor**.*
+
+<br />
+
+<p align="center">
+  <a href="https://ai-banking-system-1-pdow.onrender.com">
+    <img src="https://img.shields.io/badge/🌐_Live_Web_App-Render_Cloud-06b6d4?style=for-the-badge" alt="Live Web App" />
+  </a>
+  <a href="https://ai-banking-system-1-pdow.onrender.com/robert-dashboard">
+    <img src="https://img.shields.io/badge/🚀_1--Click_Live_Demo-Robert_Wilson_($20K)-2563eb?style=for-the-badge" alt="Live Demo" />
+  </a>
+  <a href="https://ai-banking-system-1-pdow.onrender.com/robert-dashboard/ai-advisor">
+    <img src="https://img.shields.io/badge/🤖_AI_Financial_Advisor-Try_Live-7c3aed?style=for-the-badge" alt="AI Advisor" />
+  </a>
+  <a href="https://ai-banking-system-3gzg.onrender.com/docs">
+    <img src="https://img.shields.io/badge/📑_Swagger_API-OpenAPI_3.0-10b981?style=for-the-badge" alt="Swagger Docs" />
+  </a>
+  <a href="https://ai-banking-system-1-pdow.onrender.com/AI_Banking_RAG_Framework_Documentation.pdf">
+    <img src="https://img.shields.io/badge/📘_RAG_Docs-PDF-ea580c?style=for-the-badge" alt="RAG Docs PDF" />
+  </a>
+  <img src="https://img.shields.io/badge/🔒_Source_Code-Private_Repo_(On_Request)-374151?style=for-the-badge" alt="Private Repo" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React_19-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React 19" />
+  <img src="https://img.shields.io/badge/Vite_8-646CFF?style=flat-square&logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS_v4-38B2AC?style=flat-square&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/SQLAlchemy_2.0-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/Google_Gemini_2.0-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" alt="Google Gemini" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/Render_Cloud-46E3B7?style=flat-square&logo=render&logoColor=black" alt="Render" />
+</p>
+
+</div>
+
+<!-- Optional: Copy hero-banner.svg / DASHBOARD.png / AI-ADVISOR.png into an `assets/` folder in this public repo and uncomment below:
+<p align="center">
+  <img src="assets/DASHBOARD.png" alt="AI Banking System Dashboard" width="90%" />
+</p>
+-->
+
+#### 📌 At a Glance
+
+| 🌐 Languages | 💱 Currencies | 📄 Statement Inputs | 🧠 AI Engine | 🔐 Data Model | ☁️ Hosting |
+| :---: | :---: | :---: | :---: | :---: | :---: |
+| **10** (EN + 9 Indian) | **9** (INR Lakh/Cr, USD, GBP, EUR, AED, JPY, CA$, A$, S$) | **PDF · XLSX · CSV · Screenshots (OCR)** | **Gemini 2.0 Flash + Deterministic Fallback** | **Strict Multi-User Isolation** | **Render Cloud + Docker + K8s Ready** |
+
+#### ⚡ Core Capabilities Engineered
+
+- **👤 Multi-User Auth & Strict Data Isolation** — Registration, login, and password reset with personalized dynamic URLs (`/<first-name>-dashboard`). Each user's ledger, charts, and AI context are strictly isolated in PostgreSQL—zero bleed-over from demo data.
+- **📄 Universal Statement Parser + Vision OCR** — Parses real-world bank statements (`SBI`, `HDFC`, `ICICI`, `Chase`, etc.) across `.pdf`, `.xlsx`, `.xls`, `.csv`, and screenshot images (`.png`, `.jpg`, `.webp`) using `pypdf`, `openpyxl`, and **Google Gemini Multimodal Vision OCR**, including Indian `INR`/`Cr`/`Dr` formats and zero-transaction summary PDFs.
+- **🤖 RAG-Grounded Conversational AI Advisor** — Context-aware financial advisor (`gemini-2.0-flash` grounded in each user's live PostgreSQL metrics with automatic mathematical fallback) featuring a **Purchase Affordability Engine** and **Pre-Approved Personal Loan / Discount EMI Offer Engine**.
+- **❤️ Deterministic Financial Health Scoring (`0–100`)** — Transparent scoring engine computing savings ratio, spending insights, top categories, favorite merchants, and explicit zero-liquidity detection (`Poor — 20/100`).
+- **💱 Multi-Currency & 10-Language Localization** — Automatic country-to-currency mapping (including Indian Lakh/Crore formatting like `₹2,35,780.71`) across **English, Hindi, Bengali, Telugu, Marathi, Tamil, Gujarati, Kannada, Malayalam, and Punjabi**.
+- **🔄 Self-Healing Demo Account & 3-Stage Secure Deletion** — Public demo account (`Robert Wilson`, `$20,000 USD`) auto-restores on browser refresh (`F5`) even after clearing data or making simulated purchases. Account deletion requires password verification (Admin-protected for Demo) and supports a **3-stage conversational flow** inside the AI Advisor (*retention persuasion → password verification → permanent deletion & redirect*).
+
+#### 🧭 System Architecture
+
+```mermaid
+flowchart LR
+    U["User (Web / Mobile)"] --> FE["React 19 + Vite + Tailwind CSS"]
+    FE -->|"1-Click Demo / Auth"| API["FastAPI REST Backend"]
+    FE -->|"PDF / XLSX / CSV / Image"| P["Statement Parser + Gemini Vision OCR"]
+    P --> DB[("PostgreSQL (Isolated Per-User Ledgers)")]
+    API --> DB
+    API --> O["AI Orchestrator"]
+    O --> RAG["Gemini 2.0 Flash RAG Advisor + Fallback"]
+    O --> ENG["Health Score · Spending · Offer & EMI Engines"]
+    DB --> O
+    RAG --> FE
+    ENG --> FE
+```
+
+#### 🛠️ Architecture & Tech Stack Breakdown
+
+| Layer | Technologies & Modules |
+| :--- | :--- |
+| **Frontend** | React 19, Vite 8, Tailwind CSS v4, React Router 7, Recharts, Framer Motion, Axios, Lucide Icons, React Markdown |
+| **Backend** | FastAPI, Python, SQLAlchemy 2.0, Pydantic v2, Uvicorn, bcrypt (`passlib`), JWT (`python-jose`) |
+| **AI & Document Pipeline** | Google Gemini (`google-genai`, `gemini-2.0-flash`), Multimodal Vision OCR, `pypdf`, `openpyxl`, Pillow — modularized across `orchestrator/banking_ai.py`, `spending_analyzer.py`, `financial_health.py`, `purchase_decision.py`, `offer_engine.py`, and `chat_service.py` |
+| **Database & Seeding** | PostgreSQL (`psycopg2-binary`), startup non-destructive schema migrations, automated Demo User seeder & sequence sync (`seeder.py`) |
+| **DevOps & Deployment** | Docker, Docker Compose, Kubernetes manifests (`k8s/` — backend, frontend & PostgreSQL), **Render Cloud** production hosting |
+
+<details>
+<summary><b>📡 View Core REST API Endpoints & Quick Demo Walkthrough</b></summary>
+
+<br />
+
+| Method | Endpoint | Purpose |
+| :--- | :--- | :--- |
+| `POST` | `/auth/register` · `/auth/login` | Multi-user auth with country, currency & preferred language |
+| `POST` | `/auth/forgot-password` · `/auth/delete-account` | Password reset & verified deletion (Admin-locked for Demo) |
+| `GET` | `/auth/resolve-slug/{slug}` | Dynamic `/<first-name>-dashboard` profile routing |
+| `POST` | `/statements/upload` · `/sample` · `/clear` | Multi-format parsing (PDF/Excel/CSV/Image), sample load & reset |
+| `GET` | `/dashboard` · `/transactions` · `/spending-chart` | KPI cards, ledger history & monthly area chart data |
+| `GET` | `/ai/analyze/{id}` · `/ai/financial-health/{id}` | Category insights, merchant trends & 0–100 health score |
+| `POST` | `/ai/chat` | Conversational RAG advisor, EMI/discount offers & 3-stage deletion |
+| `POST` | `/demo/reset/1` | Auto-restores Demo Account (`Robert Wilson`) to `$20,000.00` |
+
+**Quick Try (30 seconds):**
+1. Open the [**Live Demo (`Robert Wilson`)**](https://ai-banking-system-1-pdow.onrender.com/robert-dashboard) (`$20,000.00` pre-seeded account).
+2. Click **Clear Data** → press **`F5`** to watch it **auto-restore** back to `$20,000.00`.
+3. Open the [**AI Advisor**](https://ai-banking-system-1-pdow.onrender.com/robert-dashboard/ai-advisor) and ask *"Can I afford a $1,200 laptop this month?"* or *"Should I take a personal loan?"*.
+4. Create your own account on `/register`, choose **India / Hindi**, and upload any statement (or sample) to see personalized `₹ INR` analytics!
+
+</details>
+
+> 🔒 **Repository Note:** Source code is kept **private** to protect full production architecture and workflows. Live demo, interactive Swagger API docs, and RAG documentation are publicly accessible above. Repository access is available on request for recruiters and collaborators.
+
+---
+
+## 🛠️ Other Featured Projects
+
+### **1️⃣ Banking Incident AI Assistant (Production Support Automation)**
+*AI-powered secure log sanitization & contextual incident triage engine for banking production support.*
+
+- **Auto Issue-Owner Routing:** Testing/QA, Development, Deployment/Release, Infra, Database, Network
+- **Auto Severity Classification:** `Sev1 Critical` → `Sev4 Low`
+- **Secure Log Sanitization:** Masks IPs, account numbers, phone numbers, emails, file paths & server names before AI processing
+- **Dynamic RCA Prompting:** Generates context-aware, owner-specific root-cause analysis prompts
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Regex](https://img.shields.io/badge/Regex-000000?style=flat-square)
+![Automation](https://img.shields.io/badge/Automation-0A66C2?style=flat-square)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-7B61FF?style=flat-square)
+
+[![View Project](https://img.shields.io/badge/🚀_View_Project_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ai-aadi-ops/banking-incident-ai-assistant)
+
+---
+
+### **2️⃣ AI-Enhanced CI/CD Security Pipeline**
+- Automated SAST + AI-assisted code review with developer security heatmaps and secure-by-default quality gates.
+
+### **3️⃣ OpenCV-Based Eye State Detection (Award-Winning)**
+- Real-time driver drowsiness detection (**90%+ accuracy**) using Python, OpenCV & ML to help prevent fatigue-related road accidents.
+
+### **4️⃣ Conversational AI Bot (Python NLP Project)**
+- Context-aware reply generation showcasing early foundations in NLP and conversational AI systems.
+
+---
+
+## 🏦 Banking DevSecOps Experience — TCS
+
+<img align="right" src="https://images.unsplash.com/photo-1716436329836-208bea5a55e6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHw0fHxkZXZvcHMlMjBhdXRvbWF0aW9ufGVufDB8fHx8MTc1NjEzMjMzMXww&ixlib=rb-4.1.0&q=85" width="340" alt="AI Technology" />
+
+### **Core Responsibilities:**
+- Implementing **automated CI/CD pipelines** for banking applications
+- Integrating **SonarQube & Fortify** with custom Python security automation
+- Automating deployment verification & environment readiness
+- Reducing manual overhead with AI-driven workflow automation
+- Managing cloud resources with **Ansible & AWS**
+- Ensuring zero-downtime production deployments
+
+### **Measured Impact:**
+- ✔️ **99.9%** successful CI/CD execution rate
+- ✔️ **20%** cloud cost optimization
+- ✔️ **30%** reduction in deployment issues
+- ✔️ **50%** faster release cycles via AI automation
+
+<br clear="right" />
+
+---
+
+## 🛡️ DevSecOps & AI Skillset
+
+<img align="right" src="https://images.unsplash.com/photo-1552664730-d307ca884978?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Njd8MHwxfHNlYXJjaHwyfHxza2lsbCUyMGRldmVsb3BtZW50fGVufDB8fHx8MTc1NjEzMjQzOHww&ixlib=rb-4.1.0&q=85" width="300" alt="Skill Development" />
 
 ### **Security Tools & Practices**
+- 🔒 **SonarQube** – Code Quality & SAST
+- 🛡️ **Fortify SCA** – Advanced static security scanning
+- 🧪 **OWASP ZAP** – DAST & vulnerability testing
+- 🐳 **Trivy / Snyk** – Container & dependency scanning
+- 📜 Compliance reporting & pipeline security gates
 
-* 🔒 **SonarQube** – Code Quality & SAST
-* 🛡️ **Fortify SCA** – Advanced static security scanning
-* 🧪 **OWASP ZAP** – DAST and vulnerability testing
-* 🐳 **Trivy / Snyk** – Container & dependency scanning
-* 📜 Compliance reporting & pipeline security gates
+### **DevOps, Cloud & Engineering**
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge&logo=ansible&logoColor=white)
 
-### **DevOps & Cloud Platforms**
+### **Languages & Databases**
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Shell](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge&logo=gnu-bash&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge\&logo=docker)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge\&logo=kubernetes)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=for-the-badge\&logo=jenkins)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge\&logo=amazon-aws)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git)
-![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=for-the-badge\&logo=ansible)
-
-### **Languages & Scripting**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python)
-![Shell](https://img.shields.io/badge/Shell_Script-121011?style=for-the-badge\&logo=gnu-bash)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge\&logo=postgresql)
-
----
-
-## 🤖 AI-Powered DevOps — My Passion
-
-I strongly believe **AI is the next evolution of DevOps**. I integrate AI in real-world engineering to reduce human errors, accelerate delivery, and increase quality.
-
-### 🌟 How I Use AI in DevOps:
-
-* 🔍 AI-assisted code review & vulnerability detection
-* 📊 Automated insights on SonarQube & Fortify reports
-* 🧪 AI-generated test cases & scenario predictions
-* 🚨 Predictive system monitoring (failure forecasting)
-* 📝 AI-driven documentation & release summaries
-* 🤖 Building intelligent DevOps agents for CI/CD decisions
-
-### **AI Tools I Leverage:**
-
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge\&logo=openai)
-![EmergentAI](https://img.shields.io/badge/EmergentAI-0A66C2?style=for-the-badge&logo=superuser)
-![Gemini](https://img.shields.io/badge/Google%20Gemini-4285F4?style=for-the-badge&logo=google)
-![Claude](https://img.shields.io/badge/Claude-AI5CFF?style=for-the-badge&logo=anthropic)
+### **AI Platforms & Tools**
+![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+![EmergentAI](https://img.shields.io/badge/EmergentAI-0A66C2?style=for-the-badge&logo=superuser&logoColor=white)
 
 > **“AI won’t replace DevOps engineers — but DevOps engineers using AI will outperform the rest.”**
 
 ---
 
-## 🏦 Banking DevSecOps Project — TCS
-
-<img align="right" src="https://images.unsplash.com/photo-1716436329836-208bea5a55e6?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDQ2NDJ8MHwxfHNlYXJjaHw0fHxkZXZvcHMlMjBhdXRvbWF0aW9ufGVufDB8fHx8MTc1NjEzMjMzMXww&ixlib=rb-4.1.0&q=85" width="350" height="220" alt="AI Technology">
-
-### **Core Responsibilities:**
-
-* Implementing **automated CI/CD pipelines** for banking applications
-* Integrating **SonarQube, Fortify with custom Python security**
-* Automating deployment verification & environment readiness
-* Reducing manual overhead with AI-driven workflow automation
-* Managing cloud resources with Ansible & AWS
-* Ensuring zero-downtime production deployments
-
-### **Measured Impact:**
-
-* ✔️ 99.9% successful CI/CD execution
-* ✔️ 20% cloud cost optimization
-* ✔️ 30% reduction in deployment issues
-* ✔️ 50% faster release cycles via AI automation
-
----
-
-## 🧠 Featured Projects
-
-# 🏦 AI Banking System — AI-Powered Financial Intelligence ⭐
-
-<p align="center">
-  <img src="https://cdn-icons-png.flaticon.com/512/2830/2830284.png" width="200" alt="AI Banking System">
-</p>
-
-<p align="center">
-
-**An AI-powered Banking Dashboard built with React, FastAPI, PostgreSQL, Docker & Google Cloud Platform**
-
-Transforming raw banking transactions into actionable financial intelligence through AI-driven analytics and personalized financial insights.
-
-</p>
-
----
-
-# 🚀 Key Features
-
-## 💳 Smart Banking Dashboard
-
-- 📊 Real-time Account Summary
-- 💰 Income vs Expenses Overview
-- 💵 Savings Analysis
-- 🏆 AI Financial Health Score
-- 📈 Monthly Spending Trends
-
----
-
-## 🤖 AI Financial Intelligence
-
-- AI Financial Health Score
-- Spending Pattern Analysis
-- Personalized Financial Recommendations
-- Monthly Expense Analytics
-- AI-powered Customer Insights
-
----
-
-## 📊 Data Visualization
-
-- 📈 Interactive Spending Charts
-- 📂 Category-wise Expense Tracking
-- 📊 Dynamic Dashboard Cards
-- 💳 Live Recent Transactions
-
----
-
-## ⚡ FastAPI Backend APIs
-
-- Dashboard Analytics API
-- Spending Chart API
-- Recent Transactions API
-- Financial Health API
-- AI Recommendation API
-- Swagger API Documentation
-
----
-
-## 🗄️ Database
-
-- PostgreSQL
-- Dynamic Transaction Generation
-- Banking Data Seeding
-- Customer Transaction History
-
----
-
-## ☁️ Deployment
-
-- Docker
-- Docker Compose
-- Google Cloud Platform (GCP)
-- Multi-container Architecture
-
----
-
-# 🛠️ Tech Stack
-
-| Category | Technologies |
-|----------|--------------|
-| Frontend | React, Vite, Tailwind CSS |
-| Backend | FastAPI, Python |
-| Database | PostgreSQL |
-| Charts | Recharts |
-| Deployment | Docker, Docker Compose |
-| Cloud | Google Cloud Platform |
-| APIs | REST APIs |
-| Documentation | Swagger UI |
-
----
-
-# 📈 Business Value
-
-- ✅ Personalized Banking Experience
-- ✅ Intelligent Customer Insights
-- ✅ AI-assisted Financial Planning
-- ✅ Improved Customer Engagement
-- ✅ Data-driven Banking Decisions
-- ✅ Foundation for Next-generation AI Banking
-
----
-
-# 🔮 Future Roadmap
-
-- 🤖 LLM-powered Banking Assistant
-- 🚨 AI Fraud Detection
-- 💳 Loan Eligibility Prediction
-- 📈 Credit Risk Analysis
-- 🔔 Real-time Banking Notifications
-- 📄 PDF Statement Generation
-- ☸ Kubernetes Deployment
-- ⚙ GitHub Actions CI/CD Pipeline
-
----
-
-# 🌐 Live Demo
-
-## 🖥️ Frontend
-
-**URL**
-
-```
-http://35.200.182.160:5173
-```
-
----
-
-## 📄 Swagger API Documentation
-
-**URL**
-
-```
-http://35.200.182.160:8000/docs
-```
-
----
-
-## 💻 GitHub Repository
-
-**Repository**
-
-```
-https://github.com/ai-aadi-ops/AI-Banking-System
-```
-
----
-
-# 💡 Project Highlights
-
-- 🚀 End-to-End Full Stack Banking Application
-- 🤖 AI-powered Financial Analytics
-- 📊 Interactive Dashboard
-- 📈 Dynamic Spending Charts
-- 🗄️ PostgreSQL Integration
-- ⚡ Production-ready REST APIs
-- 🐳 Dockerized Multi-container Deployment
-- ☁️ Google Cloud Deployment
-- 📄 Swagger API Documentation
-- 💳 Real-world Banking Use Case
-
----
-
-# 🚀 Installation
-
-```bash
-git clone https://github.com/ai-aadi-ops/AI-Banking-System.git
-
-cd AI-Banking-System
-
-docker compose up --build
-```
-
-Open:
-
-Frontend
-
-```
-http://localhost:5173
-```
-
-Backend
-
-```
-http://localhost:8000
-```
-
-Swagger
-
-```
-http://localhost:8000/docs
-```
-
----
-
-# ⭐ If you like this project
-
-Please consider giving this repository a ⭐ on GitHub.
-
-It motivates me to build more AI-powered DevOps & Banking solutions.
-
----
-
-<p align="center">
-  <img src="https://cdn-icons-png.flaticon.com/512/4712/4712035.png" width="200" height="200" alt="AI Chatbot Logo">
-</p>
-
-### **1️⃣ AI-Enhanced CI/CD Security Pipeline**
-
-* Automated SAST + AI code review
-* Generates security heatmaps for developers
-* Ensures secure deployments by default
-
-### **2️⃣ OpenCV-Based Eye State Detection (Award-Winning)**
-
-* Real-time drowsiness detection (90%+ accuracy)
-* Built using Python, OpenCV & ML
-* Focused on reducing road accidents due to fatigue
-
-### **3️⃣ Conversational AI Bot (Python NLP Project)**
-
-* Context-aware reply generation
-* Demonstrates early foundation in AI systems
-
----
-
-### **4️⃣ Banking Incident AI Assistant (Production Support Automation)**
-
-<p align="center">
-  <img src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png" width="180" height="180" alt="Incident AI Assistant">
-</p>
-
-
-####**AI-powered secure log sanitization & contextual incident triage engine for banking production support**
-
-#### 🚀 Key Capabilities
-* Detects probable issue owner automatically:
-  - Testing / QA
-  - Development
-  - Deployment / Release
-  - Server Management / Infra
-  - Database
-  - Network
-
-* Auto severity classification:
-  - Sev1 Critical
-  - Sev2 High
-  - Sev3 Medium
-  - Sev4 Low
-
-* Secure log sanitization:
-  - Masks IPs
-  - Masks account numbers
-  - Masks phone numbers
-  - Masks emails
-  - Masks file paths
-  - Masks server names
-
-* Dynamic AI prompt generation:
-  - Context-aware RCA prompts
-  - Issue-owner specific prompts
-  - Production-ready sanitized logs for AI troubleshooting
-
-#### 🛠 Tech Stack
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
-![Regex](https://img.shields.io/badge/Regex-000000?style=for-the-badge)
-![Automation](https://img.shields.io/badge/Automation-0A66C2?style=for-the-badge)
-![AI Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-7B61FF?style=for-the-badge)
-
-#### 📈 Impact
-✔ Faster RCA preparation  
-✔ Secure AI usage with sanitized logs  
-✔ Reduced manual triage effort  
-✔ Better incident routing & ownership clarity
-
-<p align="center">
-  <a href="https://github.com/ai-aadi-ops/banking-incident-ai-assistant">
-    <img width="420" src="https://img.shields.io/badge/🚀_View_Project_on_GitHub-181717?style=for-the-badge&logo=github&logoColor=white">
-  </a>
-</p>
-
 ## 🏅 Achievements
 
-* 🏆 **TCS Constant Companion Award** – Outstanding dedication & project impact
-* 🏆 **TCS AI Spark Award** – Innovative AI integration in banking workflows
-* ⭐ **Two On-The-Spot Awards** – Rapid issue handling & continuous support
-* 🎖️ **Service Commitment Award** – Strong multi-year contribution
-* 🥇 **Best Presentation Award — OpenCV-Based Safety Project**
-* 🎓 **Growth School AI Workshop Graduate** – 3-day AI accelerator
+- 🏆 **TCS Constant Companion Award** – Outstanding dedication & project impact
+- 🏆 **TCS AI Spark Award** – Innovative AI integration in banking workflows
+- ⭐ **Two On-The-Spot Awards** – Rapid issue handling & continuous support
+- 🎖️ **Service Commitment Award** – Strong multi-year contribution
+- 🥇 **Best Presentation Award** – OpenCV-Based Safety Project
+- 🎓 **Growth School AI Workshop Graduate** – 3-day AI accelerator
 
 ---
 
-## 🎯 2025 DevSecOps + AI Roadmap 🚀
+## 🎯 2026 DevSecOps + AI Roadmap
 
 ```mermaid
 graph LR
-A[Advanced Kubernetes] --> B[Terraform & CloudFormation]
-B --> C[Security Automation & Hardening]
-C --> D[AI Agents for CI/CD Pipelines]
-D --> E[Cloud Architecture Mastery]
-E --> F[Full AI-Augmented DevSecOps Ecosystem]
+    A["Advanced Kubernetes"] --> B["Terraform & CloudFormation"]
+    B --> C["Security Automation & Hardening"]
+    C --> D["AI Agents for CI/CD Pipelines"]
+    D --> E["Cloud Architecture Mastery"]
+    E --> F["Full AI-Augmented DevSecOps Ecosystem"]
 ```
 
 ---
@@ -422,9 +279,9 @@ E --> F[Full AI-Augmented DevSecOps Ecosystem]
 
 <div align="center">
 
-![Stats](https://github-readme-stats.vercel.app/api?username=ai-aadi-ops\&show_icons=true\&theme=tokyonight)
-![Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ai-aadi-ops\&layout=compact\&theme=tokyonight)
-![Streak](https://github-readme-streak-stats.herokuapp.com/?user=ai-aadi-ops\&theme=tokyonight)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ai-aadi-ops&show_icons=true&theme=tokyonight)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ai-aadi-ops&layout=compact&theme=tokyonight)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=ai-aadi-ops&theme=tokyonight)
 
 </div>
 
@@ -434,9 +291,9 @@ E --> F[Full AI-Augmented DevSecOps Ecosystem]
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail)](https://mail.google.com/mail/?view=cm&fs=1&to=aadityaacharya2109@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin)](https://linkedin.com/in/aaditya-ops)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github)](https://github.com/ai-aadi-ops)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=aadityaacharya2109@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aaditya-ops)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ai-aadi-ops)
 
 </div>
 
@@ -444,8 +301,8 @@ E --> F[Full AI-Augmented DevSecOps Ecosystem]
 
 ## 💬 Philosophy
 
-> **“Optimization is not a task — it’s a mindset.”**
-> **“Security is a culture — automation makes it scalable.”**
+> **“Optimization is not a task — it’s a mindset.”**  
+> **“Security is a culture — automation makes it scalable.”**  
 > **“The future of DevOps is AI-Augmented DevSecOps.”**
 
 ---
