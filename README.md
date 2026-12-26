@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://ai-banking-system-1-pdow.onrender.com/robert-dashboard"><img src="https://img.shields.io/badge/🚀_Live_AI_Banking_Demo-06b6d4?style=for-the-badge" alt="Live Demo" /></a>
   <a href="https://linkedin.com/in/aaditya-ops"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:aadityaacharya2109@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="mailto:acharya.aaditya2109@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
   <img src="https://komarev.com/ghpvc/?username=ai-aadi-ops&style=for-the-badge&color=1f2937" alt="Profile Views" />
 </p>
 
@@ -291,7 +291,7 @@ graph LR
 
 <div align="center">
 
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=aadityaacharya2109@gmail.com)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=acharya.aaditya2109@gmail.com)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aaditya-ops)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ai-aadi-ops)
 
