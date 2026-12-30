@@ -15,6 +15,7 @@
   <a href="https://www.credly.com/users/aaditya-acharya.2e6db0c5"><img src="https://img.shields.io/badge/Credly_Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white" alt="Credly Badges" /></a>
   <a href="https://linkedin.com/in/aaditya-ops"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:acharya.aaditya2109@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="tel:+917303749906"><img src="https://img.shields.io/badge/📞_%2B91_73037_49906-10b981?style=for-the-badge" alt="Phone" /></a>
   <img src="https://komarev.com/ghpvc/?username=ai-aadi-ops&style=for-the-badge&color=1f2937" alt="Profile Views" />
 </p>
 
@@ -296,6 +297,7 @@ flowchart LR
 <div align="center">
 
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](https://mail.google.com/mail/?view=cm&fs=1&to=acharya.aaditya2109@gmail.com)
+[![Phone](https://img.shields.io/badge/📞_%2B91_73037_49906-10b981?style=for-the-badge)](tel:+917303749906)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/aaditya-ops)
 [![Credly](https://img.shields.io/badge/Credly_Badges-FF6B00?style=for-the-badge&logo=credly&logoColor=white)](https://www.credly.com/users/aaditya-acharya.2e6db0c5)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ai-aadi-ops)
