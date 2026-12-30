@@ -48,7 +48,7 @@ My expertise blends **DevOps + Security + Cloud + AI** to solve modern engineeri
 
 ### 🏦 **AI Banking System — Multi-User Financial Intelligence & Multilingual AI Advisor**
 
-*Transforming raw bank statements (**PDF, Excel/CSV, Screenshots**) into actionable financial intelligence with multi-currency analytics, **10+ regional languages**, and a **RAG-grounded conversational AI advisor**.*
+*Transforming raw bank statements (**PDF, Excel/CSV, Screenshots**) into actionable financial intelligence with **live multi-currency analytics**, **15 Indian & international languages**, a **RAG-grounded AI advisor**, **smart loan risk guardrails**, and **end-to-end offer checkout**.*
 
 <br />
 
@@ -61,6 +61,12 @@ My expertise blends **DevOps + Security + Cloud + AI** to solve modern engineeri
   </a>
   <a href="https://ai-banking-system-1-pdow.onrender.com/robert-dashboard/ai-advisor">
     <img src="https://img.shields.io/badge/🤖_AI_Financial_Advisor-Try_Live-7c3aed?style=for-the-badge" alt="AI Advisor" />
+  </a>
+  <a href="https://ai-banking-system-1-pdow.onrender.com/offers">
+    <img src="https://img.shields.io/badge/💳_Fake_Checkout_%26_Promo-Demo_Flow-f59e0b?style=for-the-badge" alt="Fake Checkout" />
+  </a>
+  <a href="https://ai-banking-system-1-pdow.onrender.com/manager-dashboard">
+    <img src="https://img.shields.io/badge/🔐_Bank_Manager_Portal-Governance-ef4444?style=for-the-badge" alt="Bank Manager Portal" />
   </a>
   <a href="https://ai-banking-system-3gzg.onrender.com/docs">
     <img src="https://img.shields.io/badge/📑_Swagger_API-OpenAPI_3.0-10b981?style=for-the-badge" alt="Swagger Docs" />
@@ -95,34 +101,37 @@ My expertise blends **DevOps + Security + Cloud + AI** to solve modern engineeri
 
 #### 📌 At a Glance
 
-| 🌐 Languages | 💱 Currencies | 📄 Statement Inputs | 🧠 AI Engine | 🔐 Data Model | ☁️ Hosting |
+| 🌐 Languages | 💱 Currencies | 📄 Statement Inputs | 🧠 AI Engine | 🔐 Data & Risk | ☁️ Hosting |
 | :---: | :---: | :---: | :---: | :---: | :---: |
-| **10** (EN + 9 Indian) | **9** (INR Lakh/Cr, USD, GBP, EUR, AED, JPY, CA$, A$, S$) | **PDF · XLSX · CSV · Screenshots (OCR)** | **Gemini 2.0 Flash + Deterministic Fallback** | **Strict Multi-User Isolation** | **Render Cloud + Docker + K8s Ready** |
+| **15** (EN + 9 Indian + 5 Global) | **8 Live FX** (INR, USD, GBP, EUR, AED, CAD, AUD, JPY) | **PDF · XLSX · CSV · Screenshots (OCR)** | **Gemini AI + Local Deterministic Fallback** | **Isolated DBs · 30% EMI · Manager Portal** | **Render Cloud + Docker + K8s Ready** |
 
 #### ⚡ Core Capabilities Engineered
 
-- **👤 Multi-User Auth & Strict Data Isolation** — Registration, login, and password reset with personalized dynamic URLs (`/<first-name>-dashboard`). Each user's ledger, charts, and AI context are strictly isolated in PostgreSQL—zero bleed-over from demo data.
-- **📄 Universal Statement Parser + Vision OCR** — Parses real-world bank statements (`SBI`, `HDFC`, `ICICI`, `Chase`, etc.) across `.pdf`, `.xlsx`, `.xls`, `.csv`, and screenshot images (`.png`, `.jpg`, `.webp`) using `pypdf`, `openpyxl`, and **Google Gemini Multimodal Vision OCR**, including Indian `INR`/`Cr`/`Dr` formats and zero-transaction summary PDFs.
-- **🤖 RAG-Grounded Conversational AI Advisor** — Context-aware financial advisor (`gemini-2.0-flash` grounded in each user's live PostgreSQL metrics with automatic mathematical fallback) featuring a **Purchase Affordability Engine** and **Pre-Approved Personal Loan / Discount EMI Offer Engine**.
-- **❤️ Deterministic Financial Health Scoring (`0–100`)** — Transparent scoring engine computing savings ratio, spending insights, top categories, favorite merchants, and explicit zero-liquidity detection (`Poor — 20/100`).
-- **💱 Multi-Currency & 10-Language Localization** — Automatic country-to-currency mapping (including Indian Lakh/Crore formatting like `₹2,35,780.71`) across **English, Hindi, Bengali, Telugu, Marathi, Tamil, Gujarati, Kannada, Malayalam, and Punjabi**.
-- **🔄 Self-Healing Demo Account & 3-Stage Secure Deletion** — Public demo account (`Robert Wilson`, `$20,000 USD`) auto-restores on browser refresh (`F5`) even after clearing data or making simulated purchases. Account deletion requires password verification (Admin-protected for Demo) and supports a **3-stage conversational flow** inside the AI Advisor (*retention persuasion → password verification → permanent deletion & redirect*).
+- **👤 Multi-User Auth, Live DOB Age & Strict Data Isolation** — Registration, login, and password reset with personalized dynamic URLs (`/<first-name>-dashboard`) and clean `"Welcome <Name>"` header across all 15 languages. Captures **Date of Birth (`date_of_birth`)** to dynamically calculate current age for the dashboard badge and retirement-age loan tenure limits. Each user's ledger, charts, and AI context are strictly isolated in PostgreSQL.
+- **📄 Universal Statement Parser + Vision OCR** — Parses real-world bank statements (`SBI`, `HDFC`, `ICICI`, `Chase`, etc.) across `.pdf`, `.xlsx`, `.xls`, `.csv`, and screenshot images (`.png`, `.jpg`, `.webp`) using `pypdf`, `openpyxl`, and **Google Gemini Multimodal Vision OCR**, including Indian `INR`/`Cr`/`Dr` formats.
+- **🤖 RAG-Grounded Conversational AI Advisor** — Context-aware financial advisor grounded in each user's live PostgreSQL metrics with **persistent per-account chat history** (`chat_messages`), compound amount parsing (`1 crore 30 lakh`, negations), and resilient deterministic fallback.
+- **🏷️ Positive-Balance Partner Deals** — When a user with a positive balance asks about a Home Loan, Car Loan, Two-Wheeler, Electronics, or Personal Loan, offers include currency-aware **House locations or Car models**, listed price, **discount %**, and clickable partner purchase links.
+- **💳 Fake Checkout, Bank Transfer & Alphanumeric Promo Code (`/offers`)** — Accepting any loan or purchase offer opens a realistic demo checkout asking for beneficiary bank details. Typing **any** bank detail immediately reveals a unique alphanumeric promo code (`AIBK-XXXX-XXXX`) with a **Copy** button and share instruction (*“share with that member so the applicable discount is applied”*), then displays a transfer receipt and updates the dashboard balance.
+- **🎁 Accepted Offers & Purchases Dashboard Tracking** — Dedicated **`AcceptedOffers.jsx`** dashboard section logs every redeemed purchase and accepted loan (`GET /offers/history/{id}`) showing the item/property, which offer was used, savings/discount %, promo code (copyable), masked bank details, and reference ID.
+- **❤️ Smart Loan Risk Engine & Bank Manager Portal (`/manager-dashboard`)** — Enforces a **30% safe EMI cap**, **age-based tenure cap (retire at 60, max 30 yrs)**, **80% repayment rule**, combined Home + Car evaluations, and **purpose misuse default penalties** (`11.0% / 12.5% p.a.`). Repeat post-default violations auto-block the account & AI chat until unlocked by the **Bank Manager** (applying penalty & extending tenure).
+- **💱 Live Exchange-Rate Converter & 15 Languages** — Real-time FX switcher (`GET /currency/rates?base=<code>`) preserving base DB values across **English, Hindi, Bengali, Telugu, Marathi, Tamil, Gujarati, Kannada, Malayalam, Punjabi, Spanish, French, German, Arabic, and Japanese**.
+- **🔄 Persistent Demo Account (`Reset Demo`) & 3-Stage Secure Deletion** — Public demo account (`Robert Wilson`, `$20,000 USD`) preserves active loans, balance changes, and offer purchases across page refreshes — click the navbar **`Reset Demo`** button (`POST /demo/reset/1`) to restore the original DB snapshot anytime. Account deletion is password-verified (Admin-protected for Demo) with a **3-stage conversational flow** inside the AI Advisor.
 
 #### 🧭 System Architecture
 
 ```mermaid
 flowchart LR
     U["User (Web / Mobile)"] --> FE["React 19 + Vite + Tailwind CSS"]
-    FE -->|"1-Click Demo / Auth"| API["FastAPI REST Backend"]
+    FE -->|"1-Click Demo / Auth (DOB)"| API["FastAPI REST Backend"]
     FE -->|"PDF / XLSX / CSV / Image"| P["Statement Parser + Gemini Vision OCR"]
     P --> DB[("PostgreSQL (Isolated Per-User Ledgers)")]
     API --> DB
-    API --> O["AI Orchestrator"]
-    O --> RAG["Gemini 2.0 Flash RAG Advisor + Fallback"]
-    O --> ENG["Health Score · Spending · Offer & EMI Engines"]
-    DB --> O
-    RAG --> FE
-    ENG --> FE
+    API --> O["AI Orchestrator & Risk Engine"]
+    O --> RAG["Gemini AI Advisor + Saved Chat History"]
+    O --> ENG["Health Score · EMI · Misuse · Partner Deals"]
+    ENG --> CO["/offers Fake Checkout + Promo Code"]
+    CO --> DB
+    DB --> FE
 ```
 
 #### 🛠️ Architecture & Tech Stack Breakdown
@@ -146,16 +155,21 @@ flowchart LR
 | `POST` | `/auth/forgot-password` · `/auth/delete-account` | Password reset & verified deletion (Admin-locked for Demo) |
 | `GET` | `/auth/resolve-slug/{slug}` | Dynamic `/<first-name>-dashboard` profile routing |
 | `POST` | `/statements/upload` · `/sample` · `/clear` | Multi-format parsing (PDF/Excel/CSV/Image), sample load & reset |
-| `GET` | `/dashboard` · `/transactions` · `/spending-chart` | KPI cards, ledger history & monthly area chart data |
+| `GET` | `/dashboard` · `/transactions` · `/spending-chart` | KPI cards, accepted offers, ledger history & chart data |
+| `GET` | `/currency/rates` · `/loans/summary/{id}` | Live FX rates & full loan amortization schedule |
 | `GET` | `/ai/analyze/{id}` · `/ai/financial-health/{id}` | Category insights, merchant trends & 0–100 health score |
-| `POST` | `/ai/chat` | Conversational RAG advisor, EMI/discount offers & 3-stage deletion |
-| `POST` | `/demo/reset/1` | Auto-restores Demo Account (`Robert Wilson`) to `$20,000.00` |
+| `GET` · `DELETE` | `/ai/chat/history/{id}` | Load or clear persisted per-account AI chat history |
+| `POST` | `/ai/chat` | Conversational RAG advisor, EMI/partner deals & 3-stage deletion |
+| `POST` · `GET` | `/offers/accept` · `/offers/history/{id}` | Fake checkout (bank details + promo code) & dashboard history |
+| `POST` | `/demo/reset/1` | Explicitly restores Demo Account (`Robert Wilson`) to `$20,000.00` |
+| `POST` · `GET` | `/manager/login` · `/manager/accounts` · `/manager/unblock-account` | Bank Manager Portal auth, oversight & penalty unlock |
 
 **Quick Try (30 seconds):**
 1. Open the [**Live Demo (`Robert Wilson`)**](https://ai-banking-system-1-pdow.onrender.com/robert-dashboard) (`$20,000.00` pre-seeded account).
-2. Click **Clear Data** → press **`F5`** to watch it **auto-restore** back to `$20,000.00`.
-3. Open the [**AI Advisor**](https://ai-banking-system-1-pdow.onrender.com/robert-dashboard/ai-advisor) and ask *"Can I afford a $1,200 laptop this month?"* or *"Should I take a personal loan?"*.
-4. Create your own account on `/register`, choose **India / Hindi**, and upload any statement (or sample) to see personalized `₹ INR` analytics!
+2. Open the [**AI Advisor**](https://ai-banking-system-1-pdow.onrender.com/robert-dashboard/ai-advisor) and ask *"I want a car loan of $15,000"* or *"Can I afford a $1,200 laptop this month?"* to see **partner deals** (car model / house location, discount % & link).
+3. Click **Accept Offer → Fake Checkout** (`/offers`), enter demo bank details to reveal your **alphanumeric promo code** (with Copy & share instructions), complete the transfer, and view the updated balance + **Accepted Offers & Purchases** card on the dashboard (persists across refresh!).
+4. Click **`Reset Demo`** in the navbar anytime to restore Robert Wilson back to `$20,000.00`.
+5. Create your own account on `/register` with **Date of Birth** (auto-calculates live current age), choose any of **15 languages**, and upload any statement to see personalized analytics!
 
 </details>
 
